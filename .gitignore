@@ -1,0 +1,7 @@
+.mypy_cache/
+.vscode/
+.DS_Store
+__pycache__/
+extract.py
+extract_poems.py
+catullus.xml
